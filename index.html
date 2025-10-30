@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador Dual</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <nav class="tabs">
+            <button class="tab-link active" data-target="gatos-section">
+                🐱 Búsqueda de Gatos
+            </button>
+            <button class="tab-link" data-target="estudiantes-section">
+                🎓 Búsqueda de Estudiantes
+            </button>
+        </nav>
+
+        <section id="gatos-section" class="tab-content active">
+            <h2>Cat Information Finder</h2>
+            <p>Ingresa el ID de un gato y selecciona las características que quieres ver.</p>
+
+            <form id="cat-form">
+                <div class="input-group">
+                    <label for="cat-id">Cat ID</label>
+                    <input type="text" id="cat-id" placeholder="e.g., 'abys', '0XYvRd7oD'">
+                </div>
+
+                <h3>Seleccionar Características a Mostrar</h3>
+                <div class="checkbox-grid" id="cat-checkboxes">
+                    <label><input type="checkbox" name="cat_field" value="name"> name</label>
+                    <label><input type="checkbox" name="cat_field" value="origin"> origin</label>
+                    <label><input type="checkbox" name="cat_field" value="temperament"> temperament</label>
+                    <label><input type="checkbox" name="cat_field" value="life_span"> life_span</label>
+                    <label><input type="checkbox" name="cat_field" value="wikipedia_url"> wikipedia_url</label>
+                    <label><input type="checkbox" name="cat_field" value="weight_imperial"> weight (imperial)</label>
+                    <label><input type="checkbox" name="cat_field" value="weight_metric"> weight (metric)</label>
+                    <label><input type="checkbox" name="cat_field" value="breed_id"> breed ID</label>
+                    <label><input type="checkbox" name="cat_field" value="country_code"> country_code</label>
+                    <label><input type="checkbox" name="cat_field" value="width"> width (image)</label>
+                    <label><input type="checkbox" name="cat_field" value="height"> height (image)</label>
+                    <label><input type="checkbox" name="cat_field" value="url"> url (image)</label>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Get Cat Characteristics</button>
+            </form>
+
+            <div class="results-container" id="cat-results">
+                </div>
+        </section>
+
+        <section id="estudiantes-section" class="tab-content">
+            <h2>Student Search</h2>
+            <p>Buscar por ID o nombre del estudiante</p>
+
+            <form id="student-form">
+                <div class="input-group search-bar">
+                    <input type="text" id="student-search" placeholder="Buscar por ID o nombre del estudiante">
+                    <button type="submit" class="search-icon">🔍</button>
+                </div>
+
+                <h3>Seleccionar información a mostrar</h3>
+                <div class="checkbox-grid" id="student-checkboxes">
+                    <label><input type="checkbox" name="student_field" value="id"> ID</label>
+                    <label><input type="checkbox" name="student_field" value="nombre"> Nombre</label>
+                    <label><input type="checkbox" name="student_field" value="carrera"> Carrera</label>
+                    <label><input type="checkbox" name="student_field" value="semestre"> Semestre</label>
+                    <label><input type="checkbox" name="student_field" value="promedio"> Promedio</label>
+                </div>
+
+                <button type="submit" class="btn btn-secondary">Buscar Estudiante</button>
+            </form>
+            
+            <div class="results-container" id="student-results">
+                </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
